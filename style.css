@@ -1,0 +1,40 @@
+.home-header {
+    background-color: rgb(185, 208, 223);
+    padding: 20px;
+}
+.uwm-header {
+    background-color: rgb(237, 222, 120);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.uwm-main {
+    background-color: rgb(217, 213, 213);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.uwm-footer {
+    background-color: rgb(180, 226, 235);
+    padding: 20px;
+}
+
+
+
+.viburnums-header {
+    background-color: rgb(192, 231, 237);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.viburnums-main {
+    background-color: rgb(174, 194, 166);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.viburnums-footer {
+    background-color: rgb(203, 176, 201);
+    padding: 20px;
+}
+body {
+    font-family: "roca", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
